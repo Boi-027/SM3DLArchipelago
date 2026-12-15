@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+build/
+dist/
+# game files: never publish
+*.3ds
+*.cci
+*.cxi

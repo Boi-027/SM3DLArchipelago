@@ -1,0 +1,16 @@
+name: YourName
+game: Super Mario 3D Land
+Super Mario 3D Land:
+  goal: bowser                # bowser, special_bowser, medal_hunt
+  special_worlds: false
+  medal_hunt_goal: 75
+  extra_medals: 20
+  shuffle_power_ups: true
+  gold_flag_checks: true
+  checkpoint_checks: true
+  secret_exit_checks: true
+  toad_house_checks: true
+  trap_percentage: 15
+  death_link: false
+  # With other players: put all your Star Medals in their games. Remove this line for a solo seed.
+  non_local_items: ["Star Medal"]
